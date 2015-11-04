@@ -9,6 +9,7 @@
 
     npm install react
 
-### 将src/ 目录下的JSX格式文件转成标准的JavaScript
+### 将src/ 目录下的JSX格式文件转成标准的JavaScript，并监听文件变化
 
     jsx --watch src/ build/
+
