@@ -5,6 +5,8 @@
 
     npm install -g react-tools
 
+* 如果使用自动化工具，比如 gulp 的话，可以使用相应插件 gulp-react 。
+
 ### 安装react
 
     npm install react
@@ -16,4 +18,6 @@
 ### 将src/ 目录下的JSX格式文件转成标准的JavaScript，并监听文件变化
 
     jsx --watch src/ build/
+
+
 
